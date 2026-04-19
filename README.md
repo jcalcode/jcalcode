@@ -35,7 +35,6 @@ Técnico de sistemas con experiencia en administración de infraestructura Micro
 - ☁️ Administración de infraestructura de red 
 - 🔁 Aprendiendo CI/CD, IaC y prácticas DevOps sobre Azure 
 - 🐳 Explorando contenedores: Docker y conceptos de Kubernetes
-- 🛣️ Ruta de certificaciones: **AZ-104 → AZ-400** 
 
 ---
 
